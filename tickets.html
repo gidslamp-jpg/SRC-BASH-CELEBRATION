@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Buy Tickets — SRC Bash Celebration 2026</title>
+<meta name="description" content="Buy your SRC Bash Celebration ticket — Regular, VIP, or Table. Secure your spot for the biggest UPSA SRC night of the year.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+          
+        
+<nav class="nav">
+  <div class="wrap nav-row">
+    <a href="index.html" class="brand"><span class="dot"></span>UPSA <span class="hi">SRC</span> BASH</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      
+     
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="tickets.html" class="nav-cta">Get Tickets</a></li>
+    </ul>
+    <button class="burger" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<header class="page-head">
+  <div class="wrap">
+    <span class="eyebrow">Fri 8 Aug 2026 · UPSA Auditorium Grounds</span>
+    <h1>Secure your ticket</h1>
+    <p>Choose a tier, fill in your details, and hold your entry for SRC Bash Celebration 2026. Payment is confirmed at the SRC ticket desk or via your chosen mobile money channel after submission.</p>
+  </div>
+</header>
+
+<main class="section">
+  <div class="wrap">
+    <form id="ticket-form" novalidate>
+      <div class="grid-2" style="align-items:start; gap:32px;">
+
+        <!-- Left: tiers + details -->
+        <div>
+          <div class="divider-leaf">Ticket type</div>
+          <div class="grid-3" style="grid-template-columns:1fr; gap:16px; margin-bottom:36px;">
+
+            <label class="tier selected" for="tier-regular">
+              <input type="radio" name="tier" value="regular" id="tier-regular" checked>
+              <h3>Regular</h3>
+              <span class="price">GHS 60</span>
+              <ul>
+                <li>General grounds access</li>
+                <li>All live performances</li>
+                <li>Access to food & drink stalls</li>
+              </ul>
+            </label>
+
+            <label class="tier" for="tier-vip">
+              <input type="radio" name="tier" value="vip" id="tier-vip">
+              <span class="badge">Popular</span>
+              <h3>VIP</h3>
+              <span class="price">GHS 120</span>
+              <ul>
+                <li>Everything in Regular</li>
+                <li>Elevated viewing deck</li>
+                <li>Dedicated VIP bar & fast-track entry</li>
+              </ul>
+            </label>
+
+            <label class="tier" for="tier-table">
+              <input type="radio" name="tier" value="table" id="tier-table">
+              <h3>Table (VVIP)</h3>
+              <span class="price">GHS 800</span>
+              <ul>
+                <li>Reserved table for 6 guests</li>
+                <li>Bottle service & front-of-stage view</li>
+                <li>Private entrance & host</li>
+              </ul>
+            </label>
+
+          </div>
+
+          <div class="divider-leaf">Your details</div>
+
+          <div class="field" id="name-field">
+            <label for="full-name">Full name <span class="req">*</span></label>
+            <input type="text" id="full-name" name="full-name" placeholder="e.g. Ama Serwaa Owusu" autocomplete="name">
+            <span class="error-text">Please enter your full name.</span>
+          </div>
+
+          <div class="field-row">
+            <div class="field" id="email-field">
+              <label for="email">Email address <span class="req">*</span></label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email">
+              <span class="error-text">Enter a valid email address.</span>
+            </div>
+            <div class="field" id="phone-field">
+              <label for="phone">Phone number <span class="req">*</span></label>
+              <input type="tel" id="phone" name="phone" placeholder="0XX XXX XXXX" autocomplete="tel">
+              <span class="error-text">Enter a valid phone number.</span>
+            </div>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="student-id">Student ID <span class="hint" style="display:inline;">(optional)</span></label>
+              <input type="text" id="student-id" name="student-id" placeholder="e.g. 10312345">
+            </div>
+            <div class="field">
+              <label for="quantity">Quantity</label>
+              <input type="number" id="quantity" name="quantity" min="1" max="10" value="1">
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: summary -->
+        <div>
+          <div class="divider-leaf">Order summary</div>
+          <div class="form-shell">
+            <div id="ticket-status" class="form-status"></div>
+
+            <div class="summary-row"><span>Subtotal</span><span data-sum="subtotal">GHS 60.00</span></div>
+            <div class="summary-row"><span>Service fee (5%)</span><span data-sum="fee">GHS 3.00</span></div>
+            <div class="summary-row total"><span>Total due</span><span data-sum="total">GHS 63.00</span></div>
+
+            <button type="submit" class="btn btn-primary btn-block" style="margin-top:22px;">Reserve my ticket</button>
+            <p class="hint" style="margin-top:14px;">By reserving, you agree to complete payment before the event date. Instructions are sent to your email and phone number.</p>
+          </div>
+
+          <div id="ticket-success" style="display:none; margin-top:24px;">
+            <div class="divider-leaf">Your ticket stub</div>
+            <div class="stub" id="stub"></div>
+            <p class="hint" style="margin-top:14px;">Screenshot this stub and bring it — plus your student ID — to the SRC desk to complete payment and collect your wristband.</p>
+            <a href="index.html" class="btn btn-ghost" style="margin-top:16px;">Back to event page</a>
+          </div>
+        </div>
+
+      </div>
+    </form>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-bottom">
+      <span>© 2026 UPSA SRC Bash Celebration. All rights reserved.</span>
+      <span>Built by <a href="contact.html">Gideon Lamptey</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
